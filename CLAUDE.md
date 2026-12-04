@@ -41,7 +41,7 @@ rhythm-kitchen/
 │   └── settings.json     ゲームの設定・曲・鳥の絵・せりふ
 ├── images/
 │   ├── *.webp            ゲームで使う軽い画像
-│   ├── background.jpg    背景
+│   ├── background.webp   背景(元は original/background.jpg)
 │   └── original/         作者の元の画像(大きいまま)
 ├── audio/
 │   ├── je_te_veux_loop.mp3      ゲームで使う曲(元の曲の6〜25秒)
