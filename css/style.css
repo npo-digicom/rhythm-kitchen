@@ -45,9 +45,9 @@ html, body {
   height: 100dvh;
   margin: 0 auto;
   overflow: hidden;
-  /* 背景画像(images/background.jpg ギリシャの窓とキッチン)。無いときはグラデーション */
+  /* 背景画像(images/background.webp ギリシャの窓とキッチン)。無いときはグラデーション */
   background:
-    url('../images/background.jpg') center / cover no-repeat,
+    url('../images/background.webp') center / cover no-repeat,
     linear-gradient(180deg, #FFF4E2 0%, #FFE2BA 60%, #F6C98F 100%);
   background-color: var(--cream);
 }
